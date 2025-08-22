@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpqe"
+version = "0.1.0"
+description = "DPQE library for stochastic games with endogenous types, invariant measures, stability, and platform optimization"
+authors = [{ name = "DPQE Authors" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.9"
+]
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://example.com/dpqe"
+Repository = "https://example.com/dpqe/repo"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dpqe*"]
+exclude = ["tests*"]

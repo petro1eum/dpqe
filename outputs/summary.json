@@ -1,0 +1,35 @@
+{
+  "phase": "limit_cycle",
+  "welfare": {
+    "mean": 178.3810651551987,
+    "var": 23.874125628312676,
+    "min": 163.85928815773482,
+    "max": 195.03001278437307
+  },
+  "Lcrit": 31.98347486438909,
+  "stk": {
+    "profit": 0.9779397131346015,
+    "reg_penalty": 0.04,
+    "objective": 0.9379397131346014,
+    "x_bar_mean": 0.9779399462071175,
+    "x_bar_var": 2.330725160718367e-06,
+    "L_star": 2.0
+  },
+  "diag": {
+    "Lcrit": 31.98347486438909,
+    "dPi_dL_at_Lcrit": 4.58727485705802e-16,
+    "dR_dL_at_Lcrit": 10.23305944304342,
+    "classification": "exit_risk"
+  },
+  "inv_moments": {
+    "x_bar_mean": 0.5865708895247979,
+    "x_bar_var": 6.638557191210636e-05,
+    "theta_mean": 0.5279180667521453,
+    "theta_var_mean": 0.013078988165362411
+  },
+  "outputs": {
+    "timeseries_csv": "outputs/timeseries.csv",
+    "x_bar_plot": "outputs/x_bar_timeseries.png",
+    "theta_moments_plot": "outputs/theta_moments_timeseries.png"
+  }
+}
